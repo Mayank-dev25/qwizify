@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: divine
+
+  mongodb:
+    uri: mongodb+srv://mradulcloudboost_db_user:${MONGODB_PASSWORD}@cluster0.p2j2qk5.mongodb.net/divine
+    database: divine
