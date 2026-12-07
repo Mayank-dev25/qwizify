@@ -1,11 +1,17 @@
 @import "tailwindcss";
 
-@layer base {
+/* @layer base {
   body {
     min-height: 100vh;
     background-image: url("./assets/POTG.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+  }
+} */
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
   }
 }
